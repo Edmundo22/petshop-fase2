@@ -1,0 +1,28 @@
+/* 
+  style.css
+  Estilos simples para complementar o Bootstrap na Etapa 2 do projeto PetShop.
+*/
+
+/* Ajustes de cards na home */
+.card-home {
+  box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.075);
+}
+
+/* Destaque leve ao passar o mouse em cards de produtos */
+.card-produto:hover {
+  transform: translateY(-2px);
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Legenda de fieldset para ficar mais destacada */
+legend {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Responsividade simples para formulários em telas muito pequenas */
+@media (max-width: 576px) {
+  legend {
+    font-size: 1rem;
+  }
+}
